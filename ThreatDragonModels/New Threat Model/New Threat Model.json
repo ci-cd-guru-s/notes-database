@@ -1,0 +1,18 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.1",
+  "released_at": "2026-12-07",
+  "summary": {
+    "title": "New Threat Model",
+    "owner": "fahad",
+    "description": "The CI-CD pipeline for the personel information system containing ssdlc, and will be deploy on  kubernetes using postgres database, rest api. github action, git ARGO",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "Fahad",
+    "threatTop": 0
+  }
+}
