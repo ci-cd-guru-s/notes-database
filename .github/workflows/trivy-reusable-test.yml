@@ -1,0 +1,12 @@
+
+name: Test Central Trivy Workflow
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trivy:
+    uses: ci-cd-guru-s/security_workflow/.github/workflows/trivy-dependencies.yml@main
